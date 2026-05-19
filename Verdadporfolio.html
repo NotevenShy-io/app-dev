@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VerdadPortfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            background-color: #4f94d4;
+            opacity: 90%;
+        }
+
+        .soclink h5 {
+            font-style: bold;
+        }
+
+        .content {
+            background-color: white;
+            padding: 30px;
+            margin: 40px auto;
+            max-width: 1480px;
+            border-radius: 24px;
+        }
+
+        .content .col {
+            margin-bottom: 18px;
+        }
+
+        .content .card {
+            margin-bottom: 0;
+        }
+
+        .btn-primary {
+          display: inline-block;
+          padding: 12px 24px;
+          border: 1px solid #4f4f4f;
+          border-radius: 4px;
+          transition: all 0.2s ease-in;
+          position: relative;
+          overflow: hidden;
+          font-size: 19px;
+          cursor: pointer;
+          color: black;
+          background-color: transparent;
+          box-shadow: none;
+          z-index: 1;
+        }
+
+        .btn-primary:before {
+          content: "";
+          position: absolute;
+          left: 50%;
+          transform: translateX(-50%) scaleY(1) scaleX(1.25);
+          top: 100%;
+          width: 140%;
+          height: 180%;
+          background-color: rgba(0, 0, 0, 0.05);
+          border-radius: 50%;
+          display: block;
+          transition: all 0.5s 0.1s cubic-bezier(0.55, 0, 0.1, 1);
+          z-index: -1;
+        }
+
+        .btn-primary:after {
+          content: "";
+          position: absolute;
+          left: 55%;
+          transform: translateX(-50%) scaleY(1) scaleX(1.45);
+          top: 180%;
+          width: 160%;
+          height: 190%;
+          background-color: transparent;
+          border-radius: 50%;
+          display: block;
+          transition: all 0.5s 0.1s cubic-bezier(0.55, 0, 0.1, 1);
+          z-index: -1;
+        }
+
+        .btn-primary:hover {
+          color: #000000;
+          border: 1px solid #4f4f4f;
+          background-color: transparent;
+        }
+
+        .btn-primary:hover:before,
+        .btn-primary[aria-expanded="true"]:before {
+          top: -35%;
+          background-color: rgba(0, 0, 0, 0.05);
+          transform: translateX(-50%) scaleY(1.3) scaleX(0.8);
+        }
+
+        .btn-primary:hover:after,
+        .btn-primary[aria-expanded="true"]:after {
+          top: -45%;
+          background-color: rgba(218, 238, 43, 0.733);
+          transform: translateX(-50%) scaleY(1.3) scaleX(0.8);
+        }
+
+        .btn-primary[aria-expanded="true"] {
+          color: #000000;
+          border: 1px solid #4f4f4f;
+          background-color: transparent;
+        }
+
+        .profile-section {
+          display: flex;
+          gap: 30px;
+          align-items: flex-start;
+          margin-bottom: 20px;
+        }
+
+        .profile-content {
+          flex: 1;
+        }
+
+        .profile-pic-container {
+          width: 200px;
+          height: 200px;
+          background-color: #f0f0f0;
+          border: 2px solid #ddd;
+          border-radius: 50%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          overflow: hidden;
+          flex-shrink: 0;
+        }
+
+        .profile-pic-container img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+        }
+
+        .profile-pic-placeholder {
+          color: #999;
+          text-align: center;
+          font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+<!-- As a heading -->
+<nav class="navbar bg-body-tertiary">
+  <div class="container-fluid">
+    <span class="navbar-brand mb-0 h1">My Student Portfolio</span>
+  </div>
+</nav>
+
+<div class="content">
+<div class="profile-section">
+  <div class="profile-content">
+    <h1>Christian Jay Verdad</h1>
+    <p>Hello there, my name is Christian Jay Verdad, and I am 23 years old. I am passionate about editing photos and videos, 
+      and I enjoy improving my skills by watching tutorials and learning new techniques. I am also a kind and friendly 
+      person who likes helping others and working well with people. Also you can call me CJ as my short name and not easy to forget, 
+      though my old is 23 years old but a vibe of being childish sometimes.</p>
+
+    <div class="soclink">
+    <h5>My Social Media:</h5>
+    <h6>Visit me on <a href="https://www.Facebook.com">Facebook</a>!</h6>
+    <h6>Visit me on <a href="https://www.Instagram.com">Instagram</a>!</h6>
+    <h6>You could also visit me here <a href="https://www.Github.com">Github</a>!</h6>
+    </div>
+  </div>
+  <div class="profile-pic-container">
+    <img src="WIN_20260426_22_05_29_Pro.jpg" alt="Profile Picture" style="width: 100%; height: 100%; object-fit: cover;">
+  </div>
+</div>
+
+<div class="d-grid gap-2 col-6 mx-auto">
+<p class="d-inline-flex gap-2 margin-top-100">
+  <button class="btn btn-primary" type="button" data-bs-toggle="collapse" data-bs-target="#mybackground" aria-expanded="false" aria-controls="mybackground">My Background</button>
+  <button class="btn btn-primary" type="button" data-bs-toggle="collapse" data-bs-target="#successfulprojects" aria-expanded="false" aria-controls="successfulprojects">My Successful Projects and Activities</button>
+  <button class="btn btn-primary" type="button" data-bs-toggle="collapse" data-bs-target="#reflection" aria-expanded="false" aria-controls="reflection">My Reflection </button>
+  <button class="btn btn-primary" type="button" data-bs-toggle="collapse" data-bs-target="#contactinfo" aria-expanded="false" aria-controls="contactinfo">My Contact Information </button>
+</p>
+</div>
+
+  <div class="col">
+    <div class="collapse multi-collapse" id="mybackground">
+      <div class="card card-body">
+        <h3>My Academic and Personal Background</h3>
+            <p>My name is Christian Jay Verdad, a 23-year-old student with a vibrant personality.
+               I have a passion for learning and a knack for creativity. My academic background 
+               includes studies in various fields, which has allowed me to develop a well-rounded 
+               skill set. I am always eager to take on new challenges and explore different opportunities 
+               to grow both personally and professionally.</p>
+        <h3>Skills</h3>
+        <h3>Career Objectives or Aspirations</h3>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="collapse multi-collapse" id="successfulprojects">
+      <div class="card card-body">
+        <h3>Project Title</h3>
+        <h3>Project Description</h3>
+        <h3>Tools and Technologies</h3>
+        <h3>Screenshots</h3>
+        <h3>Source Code</h3>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="collapse multi-collapse" id="reflection">
+      <div class="card card-body">
+        Some placeholder content for the second collapse component of this multi-collapse example. This panel is hidden by default but revealed when the user activates the relevant trigger.
+      </div>
+    </div>
+</div>
+<div class="col">
+    <div class="collapse multi-collapse" id="contactinfo">
+      <div class="card card-body">
+        <p>Feel free to reach out to me through the following contact information:</p>
+        <ul>
+          <li>Email: verdad.368089@fairview,sti.edu.ph
+        </ul>
+      </div>
+    </div>
+</div>
+</div>
+</body>
+</html>
